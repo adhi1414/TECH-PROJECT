@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practice coding online with TechNova EDU's browser-based editor and run simple web or Python exercises." />
+  <meta name="keywords" content="coding practice, online editor, HTML CSS JavaScript, Python practice" />
+  <meta name="author" content="TechNova" />
+  <meta name="robots" content="index, follow" />
+  <title>Coding Space - TechNova</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <div class="nav-left">
+      <div class="logo">TechNova</div>
+      <span class="brand-name">TechNova Learning Hub</span>
+    </div>
+    <div class="nav-search">
+      <input id="site-search" type="search" class="search-input" placeholder="Search courses, topics, and help..." />
+      <button class="icon-btn search-btn" id="search-btn" aria-label="Search">??</button>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="innovation.html">Innovation</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="codingspace.html">Coding Space</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="skills.html">Skills</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn mode-toggle" id="theme-toggle" aria-label="Toggle theme">??</button>
+      <button class="icon-btn notification-btn" id="notification-btn" aria-label="Notifications">
+        ??<span class="notification-count" id="notification-count">3</span>
+      </button>
+      <div class="nav-action" id="auth-action"></div>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section class="coding-space">
+    <div class="controls">
+      <div class="mode-info">
+        <div>
+          <h2 id="coding-mode-title">Coding Space</h2>
+          <p id="coding-mode-subtitle">Open a learning topic to start coding or view the course overview.</p>
+        </div>
+      </div>
+      <button id="run-btn">Run</button>
+      <button id="reset-btn">Reset</button>
+    </div>
+    <div class="editor-container">
+      <div class="editor ui-mode">
+        <h3>HTML</h3>
+        <textarea id="html-editor"><!DOCTYPE html>
+<html>
+<head>
+  <title>My Page</title>
+</head>
+<body>
+  <h1>Hello, World!</h1>
+  <p>This is a sample HTML page.</p>
+</body>
+</html></textarea>
+        <h3>CSS</h3>
+        <textarea id="css-editor">body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+}</textarea>
+        <h3>JavaScript</h3>
+        <textarea id="js-editor">console.log('Hello, World!');</textarea>
+      </div>
+      <div class="editor code-mode" style="display:none;">
+        <h3 id="code-language-label">Python Code</h3>
+        <textarea id="code-editor">print('Hello, World!')</textarea>
+      </div>
+      <div class="preview">
+        <iframe id="preview" srcdoc=""></iframe>
+        <div class="terminal" id="terminal-output"></div>
+        <div class="course-description" id="course-description"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TechNova EdTech - TechNova Skills Platform. Student-first online learning.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

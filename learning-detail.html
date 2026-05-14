@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View detailed course topics and practice recommendations for TechNova EDU learning modules." />
+  <meta name="keywords" content="course details, learning topics, study guidance, TechNova EDU" />
+  <meta name="author" content="TechNova" />
+  <meta name="robots" content="index, follow" />
+  <title>Learning Detail - TechNova</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <div class="nav-left">
+      <div class="logo">TechNova</div>
+      <span class="brand-name">TechNova Learning Hub</span>
+    </div>
+    <div class="nav-search">
+      <input id="site-search" type="search" class="search-input" placeholder="Search courses, topics, and help..." />
+      <button class="icon-btn search-btn" id="search-btn" aria-label="Search">??</button>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="innovation.html">Innovation</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="codingspace.html">Coding Space</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="skills.html">Skills</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn mode-toggle" id="theme-toggle" aria-label="Toggle theme">??</button>
+      <button class="icon-btn notification-btn" id="notification-btn" aria-label="Notifications">
+        ??<span class="notification-count" id="notification-count">3</span>
+      </button>
+      <div class="nav-action" id="auth-action"></div>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="detail-title">Learning Topic</h1>
+      <p class="detail-description">Detailed information about the selected learning topic will appear here.</p>
+      <div class="hero-buttons">
+        <a id="practice-button" href="codingspace.html" class="btn primary">Practice in Coding Space</a>
+        <a href="learning.html" class="btn secondary">Back to Learning</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="learning-content">
+    <div class="container">
+      <div class="topic-description" id="topic-description" style="display: none;">
+        <h2 id="desc-title">Topic Overview</h2>
+        <p id="desc-text">Description goes here</p>
+        <div id="desc-details"></div>
+      </div>
+      <div id="standard-content">
+        <div class="info-card" data-aos="fade-up">
+          <h2>What you will learn</h2>
+          <p>The learning page is now interactive. Each topic opens a dedicated detail page with quick guidance and study direction.</p>
+        </div>
+        <div class="info-card" data-aos="fade-up" data-aos-delay="150">
+          <h2>Next Step</h2>
+          <p>After reading the topic, practice your skills in the Coding Space with the language mode matching your choice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TechNova. Built by a CSE first-year student with premium design.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - TechNova EDU</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Student dashboard for TechNova EDU with booking, live class scheduling, payment tracking, and learning progress." />
+  <meta name="keywords" content="TechNova EDU, student dashboard, bookings, payments, learning progress, doubt support" />
+  <meta name="author" content="TechNova" />
+  <meta name="robots" content="index, follow" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <div class="nav-left">
+      <div class="logo">TechNova</div>
+      <span class="brand-name">TechNova Learning Hub</span>
+    </div>
+    <div class="nav-search">
+      <input id="site-search" type="search" class="search-input" placeholder="Search courses, topics, and help..." />
+      <button class="icon-btn search-btn" id="search-btn" aria-label="Search">??</button>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="innovation.html">Innovation</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="codingspace.html">Coding Space</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="skills.html">Skills</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn mode-toggle" id="theme-toggle" aria-label="Toggle theme">??</button>
+      <button class="icon-btn notification-btn" id="notification-btn" aria-label="Notifications">
+        ??<span class="notification-count" id="notification-count">3</span>
+      </button>
+      <div class="nav-action" id="auth-action"></div>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section class="hero dashboard-hero">
+    <div class="hero-content">
+      <span class="eyebrow">TechNova Academy</span>
+      <h1 id="dashboard-title">Welcome, Student</h1>
+      <p id="dashboard-subtitle">Manage your bookings, track progress, and access your learning hub.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn secondary">Ask a Doubt</a>
+        <a href="#booking-section" class="btn primary">Book a Class</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dashboard-stats container">
+    <div class="dashboard-grid">
+      <div class="dashboard-card" data-aos="fade-up">
+        <h3>Upcoming Bookings</h3>
+        <p id="booking-count">0</p>
+      </div>
+      <div class="dashboard-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Payments Completed</h3>
+        <p id="payment-count">0</p>
+      </div>
+      <div class="dashboard-card" data-aos="fade-up" data-aos-delay="200">
+        <h3>Active Courses</h3>
+        <p>6</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container booking-section" id="booking-section">
+    <div class="dashboard-panel" data-aos="fade-up">
+      <h2>Book a Live Class</h2>
+      <p>Choose a session package and request a schedule. Payment is simulated for demo purposes and can be replaced with a real gateway.</p>
+      <form id="booking-form" class="booking-form">
+        <div class="form-grid">
+          <select id="class-package" required>
+            <option value="">Select Package</option>
+            <option value="Review Session">Review Session - ₹499</option>
+            <option value="Project Help">Project Help - ₹899</option>
+            <option value="Exam Prep">Exam Prep - ₹699</option>
+          </select>
+          <input type="text" id="class-date" placeholder="Preferred Date" required>
+          <input type="text" id="class-time" placeholder="Preferred Time" required>
+          <input type="text" id="class-topic" placeholder="Topic / Course" required>
+        </div>
+        <textarea id="booking-notes" placeholder="Any specific requests or doubt details" rows="4" required></textarea>
+        <button type="submit" class="btn primary">Confirm Booking</button>
+      </form>
+    </div>
+
+    <div class="dashboard-panel" data-aos="fade-up" data-aos-delay="150">
+      <h2>Recent Bookings</h2>
+      <div class="booking-list" id="booking-list">
+        <p>No bookings yet. Book your first class to get started.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container payment-summary" data-aos="fade-up">
+    <h2>Available Class Packages</h2>
+    <div class="feature-grid">
+      <div class="package-card">
+        <h3>Review Session</h3>
+        <p>45-minute small group review for core course concepts.</p>
+        <p class="package-price">₹499</p>
+      </div>
+      <div class="package-card">
+        <h3>Project Help</h3>
+        <p>Guided support for your assignment or mini-project.</p>
+        <p class="package-price">₹899</p>
+      </div>
+      <div class="package-card">
+        <h3>Exam Prep</h3>
+        <p>Focused preparation session with sample problems and tips.</p>
+        <p class="package-price">₹699</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container profile-settings" id="faq-section" data-aos="fade-up">
+    <div class="dashboard-grid">
+      <div class="dashboard-panel" id="profile-section">
+        <h2>Profile & Settings</h2>
+        <div class="profile-card">
+          <p><strong>Name:</strong> <span id="profile-name">Student</span></p>
+          <p><strong>Email:</strong> <span id="profile-email">student@example.com</span></p>
+          <p><strong>Current Plan:</strong> TechNova Academy Standard</p>
+        </div>
+        <div class="settings-list">
+          <label>
+            <input type="checkbox" id="email-updates" /> Receive study reminders and notifications
+          </label>
+          <label>
+            <input type="checkbox" id="dark-mode-toggle" /> Enable dark mode by default
+          </label>
+        </div>
+      </div>
+
+      <div class="dashboard-panel faq-panel">
+        <h2>FAQ & Knowledge Base</h2>
+        <div class="faq-item">
+          <button class="faq-question">How do I book a live class?</button>
+          <div class="faq-answer"><p>Use the booking form above to select a package, choose your preferred date and topic, then confirm your request.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How do I ask a doubt?</button>
+          <div class="faq-answer"><p>Visit the Contact page or use the Ask a Doubt button in your dashboard to submit your question.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Is payment secure?</button>
+          <div class="faq-answer"><p>Yes, we provide real payment gateway scaffolding that can be connected to Stripe or PayPal for secure checkout.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TechNova EDU. Student-focused learning platform.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

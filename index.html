@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechNova EDU offers first-year engineering students online learning, doubt support, live class booking, and coding practice." />
+  <meta name="keywords" content="TechNova EDU, B.Tech learning, online classes, student dashboard, doubt support, programming" />
+  <meta name="author" content="TechNova" />
+  <meta name="robots" content="index, follow" />
+  <title>TechNova Learning Hub | TechNova EdTech</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <div class="nav-left">
+      <div class="logo">TechNova</div>
+      <span class="brand-name">TechNova Learning Hub</span>
+    </div>
+    <div class="nav-search">
+      <input id="site-search" type="search" class="search-input" placeholder="Search courses, topics, and help..." />
+      <button class="icon-btn search-btn" id="search-btn" aria-label="Search">??</button>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="innovation.html">Innovation</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="codingspace.html">Coding Space</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="skills.html">Skills</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn mode-toggle" id="theme-toggle" aria-label="Toggle theme">??</button>
+      <button class="icon-btn notification-btn" id="notification-btn" aria-label="Notifications">
+        ??<span class="notification-count" id="notification-count">3</span>
+      </button>
+      <div class="nav-action" id="auth-action"></div>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div id="particles-js"></div>
+    <div class="hero-content">
+      <span class="eyebrow">Student Success Starts Here</span>
+      <h1>Welcome to TechNova Learning Hub</h1>
+      <p>TechNova EDU helps first-year engineering students build strong foundations with guided courses, doubt support, and live online sessions.</p>
+      <div class="cta-buttons">
+        <a href="learning.html" class="btn primary">Explore Courses</a>
+        <a href="contact.html" class="btn secondary">Request a Class</a>
+      </div>
+    </div>
+    <div class="hero-badges">
+      <div class="badge">Study Resources</div>
+      <div class="badge">Doubt Support</div>
+      <div class="badge">Live Online Classes</div>
+    </div>
+  </section>
+
+  <section id="technologies" class="technologies">
+    <h2>Core Skills</h2>
+    <div class="tech-grid">
+      <div class="tech-card" data-aos="fade-up">
+        <h3>HTML & CSS Basics</h3>
+        <p>Learn how to create and style simple web pages using HTML tags and CSS properties.</p>
+      </div>
+      <div class="tech-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Python Programming</h3>
+        <p>Start with the easiest programming language - learn variables, loops, and basic commands.</p>
+      </div>
+      <div class="tech-card" data-aos="fade-up" data-aos-delay="200">
+        <h3>C Programming</h3>
+        <p>Master the fundamental language used in engineering - understand basic syntax and logic.</p>
+      </div>
+      <div class="tech-card" data-aos="fade-up" data-aos-delay="300">
+        <h3>Basic JavaScript</h3>
+        <p>Add simple interactivity to web pages with basic JavaScript commands.</p>
+      </div>
+      <div class="tech-card" data-aos="fade-up" data-aos-delay="400">
+        <h3>Computer Basics</h3>
+        <p>Understand how computers work, binary numbers, and basic computer operations.</p>
+      </div>
+      <div class="tech-card" data-aos="fade-up" data-aos-delay="500">
+        <h3>Simple Projects</h3>
+        <p>Build basic calculators, simple games, and web pages to practice what you learn.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat">
+      <h3 id="students">1000+</h3>
+      <p>First-Year Students</p>
+    </div>
+    <div class="stat">
+      <h3 id="projects">500+</h3>
+      <p>Student Projects</p>
+    </div>
+    <div class="stat">
+      <h3 id="technologies-count">6</h3>
+      <p>Core Skills</p>
+    </div>
+  </section>
+
+  <section class="student-features">
+    <h2>Student Support for Every Step</h2>
+    <div class="feature-grid">
+      <div class="feature-card" data-aos="fade-up">
+        <h3>Ask Doubts Anytime</h3>
+        <p>Submit questions and receive clear answers for assignments, exams, and course concepts.</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Live Online Classes</h3>
+        <p>Book live teaching sessions for guided learning, exam preparation, and project support.</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+        <h3>Practice & Projects</h3>
+        <p>Work on practical exercises, coding challenges, and mini-projects for real skill-building.</p>
+      </div>
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+        <h3>Course Library</h3>
+        <p>Access lessons for HTML, CSS, JavaScript, Python, AI basics, cybersecurity, and engineering essentials.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TechNova EdTech - TechNova Skills Platform. Student-first online learning.</p>
+    <div class="social-links">
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter</a>
+      <a href="#">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - TechNova EDU</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Sign up for TechNova EDU and gain access to live classes, doubt support, and a personalized student dashboard." />
+  <meta name="keywords" content="TechNova EDU, signup, student portal, online learning, education" />
+  <meta name="author" content="TechNova" />
+  <meta name="robots" content="index, follow" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <div class="nav-left">
+      <div class="logo">TechNova</div>
+      <span class="brand-name">TechNova Learning Hub</span>
+    </div>
+    <div class="nav-search">
+      <input id="site-search" type="search" class="search-input" placeholder="Search courses, topics, and help..." />
+      <button class="icon-btn search-btn" id="search-btn" aria-label="Search">??</button>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="innovation.html">Innovation</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="codingspace.html">Coding Space</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="skills.html">Skills</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn mode-toggle" id="theme-toggle" aria-label="Toggle theme">??</button>
+      <button class="icon-btn notification-btn" id="notification-btn" aria-label="Notifications">
+        ??<span class="notification-count" id="notification-count">3</span>
+      </button>
+      <div class="nav-action" id="auth-action"></div>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">Create Account</span>
+      <h1>Join TechNova EDU</h1>
+      <p>Register to unlock student tools, personalized learning, and live tutoring support.</p>
+      <div class="auth-card" data-aos="fade-up">
+        <form id="signup-form" class="auth-form">
+          <input type="text" id="signup-name" placeholder="Your Name" required>
+          <input type="email" id="signup-email" placeholder="Email Address" required>
+          <input type="password" id="signup-password" placeholder="Password" required>
+          <input type="password" id="signup-confirm" placeholder="Confirm Password" required>
+          <button type="submit" class="btn primary">Create Account</button>
+        </form>
+        <p>Already registered? <a href="login.html">Login here</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TechNova EDU. Student-focused learning platform.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

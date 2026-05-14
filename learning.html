@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse TechNova EDU learning modules for HTML, CSS, JavaScript, Python, AI, and cybersecurity with student-focused guidance." />
+  <meta name="keywords" content="learning modules, HTML, CSS, JavaScript, Python, AI, cybersecurity" />
+  <meta name="author" content="TechNova" />
+  <meta name="robots" content="index, follow" />
+  <title>Learning - TechNova</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <div class="nav-left">
+      <div class="logo">TechNova</div>
+      <span class="brand-name">TechNova Learning Hub</span>
+    </div>
+    <div class="nav-search">
+      <input id="site-search" type="search" class="search-input" placeholder="Search courses, topics, and help..." />
+      <button class="icon-btn search-btn" id="search-btn" aria-label="Search">??</button>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="innovation.html">Innovation</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="codingspace.html">Coding Space</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="skills.html">Skills</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn mode-toggle" id="theme-toggle" aria-label="Toggle theme">??</button>
+      <button class="icon-btn notification-btn" id="notification-btn" aria-label="Notifications">
+        ??<span class="notification-count" id="notification-count">3</span>
+      </button>
+      <div class="nav-action" id="auth-action"></div>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Learn Core Technical Skills</h1>
+      <p>Structured beginner-friendly modules designed for B.Tech first-year students. Master programming, web development, and modern technologies.</p>
+    </div>
+  </section>
+
+  <section class="learning">
+    <div class="container">
+      <div class="learning-grid">
+        <div class="learning-card" data-topic="HTML" data-aos="fade-up">
+          <h3>HTML</h3>
+          <p>Learn how to create web pages using simple tags and structure.</p>
+          <a href="learning-detail.html?topic=html" class="btn primary">Start Learning</a>
+        </div>
+        <div class="learning-card" data-topic="CSS" data-aos="fade-up" data-aos-delay="100">
+          <h3>CSS</h3>
+          <p>Make your web pages look beautiful with colors and layouts.</p>
+          <a href="learning-detail.html?topic=css" class="btn primary">Start Learning</a>
+        </div>
+        <div class="learning-card" data-topic="JavaScript" data-aos="fade-up" data-aos-delay="200">
+          <h3>JavaScript</h3>
+          <p>Add buttons and simple interactions to your web pages.</p>
+          <a href="learning-detail.html?topic=javascript" class="btn primary">Start Learning</a>
+        </div>
+        <div class="learning-card" data-topic="Python" data-aos="fade-up" data-aos-delay="300">
+          <h3>Python</h3>
+          <p>Start programming with the easiest language - learn basic commands and logic.</p>
+          <a href="learning-detail.html?topic=python" class="btn primary">Start Learning</a>
+        </div>
+        <div class="learning-card" data-topic="AI" data-aos="fade-up" data-aos-delay="400">
+          <h3>AI</h3>
+          <p>Learn about smart computers that can learn and help with tasks.</p>
+          <a href="learning-detail.html?topic=ai" class="btn primary">Start Learning</a>
+        </div>
+        <div class="learning-card" data-topic="Cybersecurity" data-aos="fade-up" data-aos-delay="500">
+          <h3>Cybersecurity</h3>
+          <p>Keep your computer and information safe from internet dangers.</p>
+          <a href="learning-detail.html?topic=cybersecurity" class="btn primary">Start Learning</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TechNova EdTech - TechNova Skills Platform. Student-first online learning.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

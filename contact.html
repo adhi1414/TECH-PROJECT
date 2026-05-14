@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact TechNova EDU to ask doubts, book live classes, and get support for first-year engineering studies." />
+  <meta name="keywords" content="contact, doubt support, class booking, student support" />
+  <meta name="author" content="TechNova" />
+  <meta name="robots" content="index, follow" />
+  <title>Contact - TechNova</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <div class="nav-left">
+      <div class="logo">TechNova</div>
+      <span class="brand-name">TechNova Learning Hub</span>
+    </div>
+    <div class="nav-search">
+      <input id="site-search" type="search" class="search-input" placeholder="Search courses, topics, and help..." />
+      <button class="icon-btn search-btn" id="search-btn" aria-label="Search">??</button>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="innovation.html">Innovation</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="codingspace.html">Coding Space</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="skills.html">Skills</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn mode-toggle" id="theme-toggle" aria-label="Toggle theme">??</button>
+      <button class="icon-btn notification-btn" id="notification-btn" aria-label="Notifications">
+        ??<span class="notification-count" id="notification-count">3</span>
+      </button>
+      <div class="nav-action" id="auth-action"></div>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Get Help with Your Learning</h1>
+      <p>Have questions about your B.Tech courses? We're here to help!</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="container contact-grid">
+      <div class="contact-panel" data-aos="fade-up">
+        <span class="eyebrow">Ask a Doubt</span>
+        <h2>Reach Out for Help or Online Classes</h2>
+        <p>Submit your request for doubt support, a live class, or personalized course materials.</p>
+        <form class="contact-form">
+          <div class="form-grid">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <select id="request-type" required>
+              <option value="">Select Request Type</option>
+              <option value="ask-doubt">Ask a Doubt</option>
+              <option value="book-class">Book a Live Class</option>
+              <option value="course-info">Request Course Info</option>
+            </select>
+            <input type="text" id="request-course" placeholder="Course / Topic (e.g. HTML, Python)" required>
+          </div>
+          <textarea id="message" placeholder="Write your question or request" rows="6" required></textarea>
+          <button type="submit">Send Request</button>
+        </form>
+      </div>
+
+      <div class="contact-panel contact-info" data-aos="fade-up" data-aos-delay="200">
+        <h3>How We Help Students</h3>
+        <p>We provide guided lessons, doubt clarification, and live tutoring for first-year engineering students.</p>
+        <div class="info-card">
+          <h4>Live Class Planning</h4>
+          <p>Book a session with a tutor for focused study, exam review, or project support.</p>
+        </div>
+        <div class="info-card">
+          <h4>Doubt Support</h4>
+          <p>Send your questions and get help to understand concepts, assignments, or code.</p>
+        </div>
+        <div class="info-card">
+          <h4>Study Materials</h4>
+          <p>Receive curated resources and a study path for a strong semester performance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TechNova EdTech - TechNova Skills Platform. Student-first online learning.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

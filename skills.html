@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Follow the TechNova EDU skills roadmap for first-year B.Tech students in programming, web development, and computer science foundations." />
+  <meta name="keywords" content="skills roadmap, B.Tech programming, computer science foundation" />
+  <meta name="author" content="TechNova" />
+  <meta name="robots" content="index, follow" />
+  <title>Skills - TechNova</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <div class="nav-left">
+      <div class="logo">TechNova</div>
+      <span class="brand-name">TechNova Learning Hub</span>
+    </div>
+    <div class="nav-search">
+      <input id="site-search" type="search" class="search-input" placeholder="Search courses, topics, and help..." />
+      <button class="icon-btn search-btn" id="search-btn" aria-label="Search">??</button>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="innovation.html">Innovation</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="codingspace.html">Coding Space</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="skills.html">Skills</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn mode-toggle" id="theme-toggle" aria-label="Toggle theme">??</button>
+      <button class="icon-btn notification-btn" id="notification-btn" aria-label="Notifications">
+        ??<span class="notification-count" id="notification-count">3</span>
+      </button>
+      <div class="nav-action" id="auth-action"></div>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Your Learning Path</h1>
+      <p>Step-by-step guide to building essential skills for B.Tech first-year students.</p>
+    </div>
+  </section>
+
+  <section class="skills">
+    <div class="container">
+      <h2>First-Year Programming Roadmap</h2>
+      <div class="timeline">
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="content">
+            <h3>Programming Basics</h3>
+            <p>Learn fundamental concepts like variables, loops, and conditional statements in C and Python.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="content">
+            <h3>Web Development</h3>
+            <p>Create your first websites using HTML for structure and CSS for styling.</p>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="content">
+            <h3>JavaScript Fundamentals</h3>
+            <p>Add interactivity to web pages with basic JavaScript programming.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="content">
+            <h3>Problem Solving</h3>
+            <p>Practice logical thinking and algorithmic problem-solving with simple coding challenges.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>Computer Science Foundation</h2>
+      <div class="timeline">
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="content">
+            <h3>How Computers Work</h3>
+            <p>Learn the basics of computer hardware and software.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="content">
+            <h3>Data and Information</h3>
+            <p>Understand how computers store and organize information.</p>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="content">
+            <h3>Number Systems</h3>
+            <p>Learn about binary numbers and how computers count.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="content">
+            <h3>Basic Math for Computing</h3>
+            <p>Use simple math to solve computer problems.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>AI Engineer Roadmap</h2>
+      <div class="timeline">
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="content">
+            <h3>Mathematics</h3>
+            <p>Linear algebra, calculus, statistics.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="content">
+            <h3>Programming</h3>
+            <p>Python, data structures, algorithms.</p>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="content">
+            <h3>Machine Learning</h3>
+            <p>Supervised/unsupervised learning, neural networks.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="content">
+            <h3>Deep Learning</h3>
+            <p>Advanced neural networks, computer vision, NLP.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>Cybersecurity Roadmap</h2>
+      <div class="timeline">
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="content">
+            <h3>Networking</h3>
+            <p>Understand network protocols and architecture.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="content">
+            <h3>Security Fundamentals</h3>
+            <p>Cryptography, authentication, access control.</p>
+          </div>
+        </div>
+        <div class="timeline-item left" data-aos="fade-right">
+          <div class="content">
+            <h3>Threat Analysis</h3>
+            <p>Vulnerability assessment, penetration testing.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="content">
+            <h3>Incident Response</h3>
+            <p>Forensics, compliance, ethical hacking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 TechNova EdTech - TechNova Skills Platform. Student-first online learning.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
